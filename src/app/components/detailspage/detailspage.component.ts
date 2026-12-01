@@ -31,18 +31,23 @@ export class DetailspageComponent implements OnInit {
     if (typeof window !== 'undefined') {
       window.scrollTo(0, 0);
     }
+    this.dataService.getData().subscribe(data => {
+      this.alldata = Array.isArray(data) ? data : [];
+      this.updateSelectedItem();
+    });
     this.route.queryParams.subscribe(params => {
       this.place = params['title'] || '';
+      this.updateSelectedItem();
     });
-
-    this.displayData();
   }
 
-  displayData() {
-    this.dataService.getData().subscribe(data => {
-      this.alldata = data;
-      this.item = this.alldata.filter((trip: any) => trip.package_name.toLowerCase() === this.place.toLowerCase())[0];
-    });
+  private updateSelectedItem(): void {
+    if (!Array.isArray(this.alldata) || !this.alldata.length || !this.place) {
+      return;
+    }
+    this.item = this.alldata.find(
+      (trip: any) => trip.package_name?.toLowerCase() === this.place.toLowerCase()
+    );
   }
 
   onButtonClick(item: any) {

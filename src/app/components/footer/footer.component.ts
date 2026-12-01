@@ -22,9 +22,10 @@ export class FooterComponent {
   constructor(private router: Router) {}
 
   openAllPackages(category: any) {
-    window.scrollTo(0, 0);
+    if (typeof window !== 'undefined') {
+      window.scrollTo(0, 0);
+    }
 
-    // Determine the data based on the category
     let data: any[] = [];
     if (category === 'International') {
       data = this.International;
@@ -34,15 +35,9 @@ export class FooterComponent {
       data = this.Temple;
     }
 
-    // Navigate to the home page first
-    this.router.navigate(['/home']).then(() => {
-      // After navigating to the home page, wait for a short period before navigating back
-      setTimeout(() => {
-        // Navigate back to the current page with the updated data
-        this.router.navigate(['/packagelist'], {
-          state: { item: data, title: category },
-        });
-      }, 0); // 500ms delay (you can adjust this duration)
+    this.router.navigate(['/packagelist'], {
+      queryParams: { category },
+      state: { item: data, title: category },
     });
   }
 

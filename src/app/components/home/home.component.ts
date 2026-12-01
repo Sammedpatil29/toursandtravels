@@ -100,9 +100,15 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   openAllPackages(category: any) {
     if (category == 'International') {
-      this.router.navigate(['/packagelist'], { state: { item: this.internationalPackages, title: category } });
+      this.router.navigate(['/packagelist'], {
+        queryParams: { category },
+        state: { item: this.internationalPackages, title: category }
+      });
     } else if (category == 'Domestic') {
-      this.router.navigate(['/packagelist'], { state: { item: this.domesticPackages, title: category } });
+      this.router.navigate(['/packagelist'], {
+        queryParams: { category },
+        state: { item: this.domesticPackages, title: category }
+      });
     }
   }
 

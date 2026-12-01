@@ -1,5 +1,7 @@
-import { Component, Input } from '@angular/core';
-import { Router } from '@angular/router';
+import { Component, Input, OnDestroy, OnInit } from '@angular/core';
+import { NavigationEnd, Router } from '@angular/router';
+import { Subscription } from 'rxjs';
+import { filter } from 'rxjs/operators';
 
 @Component({
   selector: 'app-navbar',
@@ -8,12 +10,44 @@ import { Router } from '@angular/router';
   templateUrl: './navbar.component.html',
   styleUrl: './navbar.component.css'
 })
-export class NavbarComponent {
+export class NavbarComponent implements OnInit, OnDestroy {
   @Input() International: any[] = [];  // Array of international trips
   @Input() Domestic: any[] = [];
   @Input() Temple: any[] = [];
+  activeMenu: string = 'Home';
+  private routerSub?: Subscription;
 
   constructor(private router: Router) { }
+
+  ngOnInit(): void {
+    this.syncActiveMenu(this.router.url);
+    this.routerSub = this.router.events
+      .pipe(filter((event): event is NavigationEnd => event instanceof NavigationEnd))
+      .subscribe((event) => {
+        this.syncActiveMenu(event.urlAfterRedirects);
+      });
+  }
+
+  ngOnDestroy(): void {
+    this.routerSub?.unsubscribe();
+  }
+
+  private syncActiveMenu(url: string): void {
+    if (url.startsWith('/aboutus')) {
+      this.activeMenu = 'AboutUs';
+    } else if (url.startsWith('/contact')) {
+      this.activeMenu = 'all';
+    } else if (url.startsWith('/packagelist')) {
+      const match = url.match(/[?&]category=([^&]+)/i);
+      if (match) {
+        this.activeMenu = decodeURIComponent(match[1]);
+      }
+    } else if (url.startsWith('/search')) {
+      this.activeMenu = 'search';
+    } else if (url === '/' || url.startsWith('/home')) {
+      this.activeMenu = 'Home';
+    }
+  }
 
 navigate(event:any) {
   this.activeMenu = event;
@@ -39,13 +73,12 @@ navigate(event:any) {
   }
 }
 
-activeMenu: string = 'Home'; // Default active menu
-
 openAllPackages(category:any) {
   this.activeMenu = category;
-  window.scrollTo(0, 0);
+  if (typeof window !== 'undefined') {
+    window.scrollTo(0, 0);
+  }
 
-  // Determine the data based on the category
   let data: any[] = [];
   if (category === 'International') {
     data = this.International;
@@ -55,14 +88,9 @@ openAllPackages(category:any) {
     data = this.Temple;
   }
 
-  // Navigate to the home page first
-  this.router.navigate(['/home']).then(() => {
-    // After navigating to the home page, wait for a short period before navigating back
-    setTimeout(() => {
-      // Navigate back to the current page with the updated data
-      this.router.navigate(['/packagelist'], { state: { item: data, title: category } });
-    }, 0);  // 500ms delay (you can adjust this duration)
+  this.router.navigate(['/packagelist'], {
+    queryParams: { category },
+    state: { item: data, title: category }
   });
-
 }
 }

@@ -17,8 +17,9 @@ FROM nginx:alpine
 # Remove default nginx files
 RUN rm -rf /usr/share/nginx/html/*
 
-# Copy Angular build output
-COPY --from=build /app/dist/* /usr/share/nginx/html/
+# Copy Nginx SPA config and Angular browser build output
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /app/dist/browser /usr/share/nginx/html
 
 # Internal container port
 EXPOSE 80
