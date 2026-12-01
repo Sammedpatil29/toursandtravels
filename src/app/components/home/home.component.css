@@ -9,11 +9,34 @@
 
   .truncate-text-one {
     display: -webkit-box;
-    -webkit-line-clamp: 1;  /* Limits the text to 2 lines */
+    -webkit-line-clamp: 1;
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
-    white-space: normal; /* Ensures that text wraps normally */
+    white-space: normal;
+  }
+
+  .home1-banner-area .container-fluid {
+    position: relative;
+  }
+
+  .slider-btn-grp .slider-btn {
+    background: rgba(16, 12, 8, 0.35);
+    z-index: 100;
+    pointer-events: auto;
+    padding: 0;
+  }
+
+  .slider-btn-grp .slider-btn:hover {
+    background-color: var(--primary-color1);
+    border-color: var(--primary-color1);
+  }
+
+  .primary-btn1,
+  .primary-btn2,
+  .secondary-btn1,
+  .eg-tag span {
+    white-space: nowrap;
   }
 
   .iframe {

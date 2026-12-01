@@ -219,7 +219,7 @@
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ],
-    "imageUrl": "assets/img/home-banner-europe-2.png",
+    "imageUrl": "assets/img/home-banner-europe-2.jpg",
     "title": "Charming European Cities"
   },
   {
@@ -417,8 +417,8 @@
       "Small vehicle charges in boat no-entry areas.",
       "Flight ticket."
     ],
-    "media": ["assets/img/package_chardham.png"],
-    "imageUrl": "assets/img/home-banner-chardam-2.png",
+    "media": ["assets/img/package_chardham.jpg"],
+    "imageUrl": "assets/img/home-banner-chardam-2.jpg",
     "title": "Sacred Spiritual Journey"
   },
   {
@@ -530,7 +530,7 @@
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ],
-    "imageUrl": "assets/img/home-banner-kerala-2.png",
+    "imageUrl": "assets/img/home-banner-kerala-2.jpg",
     "title": "God's Own Country"
   }
 ]

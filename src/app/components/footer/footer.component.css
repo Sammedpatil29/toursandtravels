@@ -5,6 +5,7 @@
 .click {
   cursor: pointer;
 }
+
 .imagebg {
   max-width: 100%;
   height: auto;
@@ -12,6 +13,25 @@
   padding: 10px;
   border-radius: 10px;
 }
-/* img {
-  
-} */
+
+.footer-section .footer-top .footer-widget .widget-list li a,
+.footer-section .footer-top .footer-widget .primary-btn1,
+.footer-section .footer-top .footer-widget .single-contact .single-line-link,
+.footer-section .footer-bottom .footer-right ul li a {
+  white-space: nowrap;
+}
+
+.footer-section .footer-bottom .footer-right ul {
+  flex-wrap: nowrap;
+}
+
+.footer-section .footer-top .footer-widget .single-contact .email-link {
+  font-size: 14.5px;
+  white-space: nowrap;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .footer-section .footer-top .footer-widget .single-contact .email-link {
+    font-size: 13px;
+  }
+}

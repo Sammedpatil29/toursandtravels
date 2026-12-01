@@ -14,7 +14,9 @@ export class ContactComponent implements OnInit{
 constructor(private route: ActivatedRoute){}
 
 ngOnInit(): void {
-  window.scrollTo(0,0)
+  if (typeof window !== 'undefined') {
+    window.scrollTo(0, 0);
+  }
   this.route.queryParams.subscribe(params => {
     this.branch = params['branch']
   })

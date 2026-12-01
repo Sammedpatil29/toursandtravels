@@ -14,7 +14,6 @@ export class NavbarComponent {
   @Input() Temple: any[] = [];
 
   constructor(private router: Router) { }
-gmail:string = 'srimahaadevtoursntravels@gmail.com'
 
 navigate(event:any) {
   this.activeMenu = event;

@@ -3,13 +3,12 @@ import { NavbarComponent } from "../navbar/navbar.component";
 import { FooterComponent } from "../footer/footer.component";
 import { RouterOutlet } from '@angular/router';
 import { DataService } from '../../services/data.service';
-import { DialogComponent } from '../dialog/dialog.component';
 import { Title, Meta} from '@angular/platform-browser';
 
 @Component({
   selector: 'app-layout',
   standalone: true,
-  imports: [NavbarComponent, FooterComponent, RouterOutlet, DialogComponent],
+  imports: [NavbarComponent, FooterComponent, RouterOutlet],
   templateUrl: './layout.component.html',
   styleUrl: './layout.component.css'
 })
@@ -29,27 +28,17 @@ export class LayoutComponent implements OnInit {
     window.open(whatsappUrl, '_blank');
   }
 
-  tripPackages:any;
-  internationalPackages:any;
-  specialPackages:any;
-  domesticPackages:any;
-  templePackages:any;
-  internationalPackagesForHome:any;
-  domesticPackagesForHome:any;
-  specialPackagesForHome:any;
-  templePackagesForHome:any;
-  getTripData(){
+  tripPackages: any;
+  internationalPackages: any;
+  domesticPackages: any;
+  templePackages: any;
+
+  getTripData() {
     this.dataService.getData().subscribe((data) => {
-   this.tripPackages = data;
-   this.internationalPackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('International'));
-   this.domesticPackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('Domestic'));
-   this.specialPackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('Special'));
-   this.templePackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('Temple'));
-   this.internationalPackagesForHome = this.internationalPackages.slice(0,3)
-   this.domesticPackagesForHome = this.domesticPackages.slice(0,3)
-   this.specialPackagesForHome = this.specialPackages.slice(0,3)
-   this.templePackagesForHome = this.templePackages.slice(0,3)
-   
-    })
-   }
+      this.tripPackages = data;
+      this.internationalPackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('International'));
+      this.domesticPackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('Domestic'));
+      this.templePackages = this.tripPackages.filter((item: { category: string[] }) => item.category.includes('Temple'));
+    });
+  }
 }

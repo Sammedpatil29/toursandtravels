@@ -1,27 +1,26 @@
 import { Component, OnInit } from '@angular/core';
 import { DataService } from '../../services/data.service';
-import { Route, Router } from '@angular/router';
+import { Router } from '@angular/router';
 import { CommonModule } from '@angular/common';
-import { NavbarComponent } from "../navbar/navbar.component";
 
 @Component({
   selector: 'app-search',
   standalone: true,
-  imports: [CommonModule, NavbarComponent],
+  imports: [CommonModule],
   templateUrl: './search.component.html',
   styleUrl: './search.component.css'
 })
-export class SearchComponent implements OnInit{
+export class SearchComponent implements OnInit {
+  searchTerm: string = '';
+  filteredData: any[] = [];
+  allTripData: any[] = [];
 
-  constructor(private dataService: DataService, private router: Router){}
+  constructor(private dataService: DataService, private router: Router) {}
 
   ngOnInit(): void {
-    this.allData()
+    this.allData();
   }
 
-  searchTerm: string = '';
-  filteredData: any;
-allTripData:any;
   allData(){
     this.dataService.getData().subscribe((data:any) => {
 this.allTripData = data;

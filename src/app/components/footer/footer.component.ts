@@ -1,15 +1,7 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, inject } from '@angular/core';
 import { Router } from '@angular/router';
-import { DataService } from '../../services/data.service';
-import { ChangeDetectionStrategy, inject } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
-import {
-  MatDialog,
-  MatDialogActions,
-  MatDialogClose,
-  MatDialogContent,
-  MatDialogTitle,
-} from '@angular/material/dialog';
+import { MatDialog } from '@angular/material/dialog';
 import { DialogComponent } from '../dialog/dialog.component';
 
 @Component({
@@ -19,7 +11,7 @@ import { DialogComponent } from '../dialog/dialog.component';
   templateUrl: './footer.component.html',
   styleUrl: './footer.component.css',
 })
-export class FooterComponent implements OnInit {
+export class FooterComponent {
   readonly dialog = inject(MatDialog);
 
   @Input() International: any[] = []; // Array of international trips
@@ -27,9 +19,7 @@ export class FooterComponent implements OnInit {
   @Input() Temple: any[] = [];
   email: string = 'srimahaadevtoursntravels@gmail.com';
 
-  constructor(private router: Router, private dataService: DataService) {}
-
-  ngOnInit(): void {}
+  constructor(private router: Router) {}
 
   openAllPackages(category: any) {
     window.scrollTo(0, 0);

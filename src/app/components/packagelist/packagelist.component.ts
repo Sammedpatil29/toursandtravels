@@ -1,6 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component, OnDestroy, OnInit } from '@angular/core';
-import { ActivatedRoute, Router, NavigationEnd  } from '@angular/router';
+import { Router, NavigationEnd } from '@angular/router';
 import { Subscription } from 'rxjs';
 
 @Component({
@@ -11,18 +11,22 @@ import { Subscription } from 'rxjs';
   styleUrl: './packagelist.component.css'
 })
 export class PackagelistComponent implements OnInit, OnDestroy {
-  items: any[];
+  items: any[] = [];
   title: any;
   private routerSub: Subscription = new Subscription();
 
-  constructor(private router:Router, private route: ActivatedRoute) {
-    const navigation = window.history.state; // Retrieve data passed via router state
-    this.items = navigation?.item || [];
-    this.title = navigation?.title;
+  constructor(private router: Router) {
+    if (typeof window !== 'undefined') {
+      const navigation = window.history.state;
+      this.items = navigation?.item || [];
+      this.title = navigation?.title;
+    }
   }
 
   ngOnInit(): void {
-    window.scrollTo(0,0)
+    if (typeof window !== 'undefined') {
+      window.scrollTo(0, 0);
+    }
     this.loadPackagesFromState();
 
     // Subscribe to router events to detect when route changes (including same route with new data)
@@ -42,12 +46,16 @@ export class PackagelistComponent implements OnInit, OnDestroy {
 
   // Load the packages from the state passed during navigation
   private loadPackagesFromState() {
+    if (typeof window === 'undefined') {
+      return;
+    }
     const state = window.history.state;
 
     if (state && state.item && state.title) {
-      this.items = state.item;  // Update the packages data
-      this.title = state.title;    // Update the title/category
-    }}
+      this.items = state.item;
+      this.title = state.title;
+    }
+  }
 
 
   

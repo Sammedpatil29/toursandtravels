@@ -1,6 +1,113 @@
-/* Example CSS */
 .menu-list li.active a {
-    color: var(--primary-color1);  /* Change to your desired active color */
-    font-weight: bold; /* Optional: Make the active item bold */
+  color: var(--primary-color1);
+  font-weight: bold;
+}
+
+.topbar-phones {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.topbar-phones a {
+  white-space: nowrap;
+  display: inline-block;
+}
+
+@media (min-width: 992px) {
+  header.style-1 {
+    padding: 0 2.5%;
+    gap: 12px;
+    flex-wrap: nowrap;
   }
-  
+
+  header.style-1 .company-logo {
+    flex-shrink: 0;
+  }
+
+  header.style-1 .company-logo img {
+    max-width: 210px;
+    height: auto;
+  }
+
+  header.style-1 .main-menu {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  header.style-1 .main-menu ul.menu-list {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li {
+    flex-shrink: 0;
+    padding: 0 4px;
+    white-space: nowrap;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li.menu-item-has-children {
+    padding-right: 18px;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li.menu-item-has-children::after {
+    top: 50%;
+    right: 4px;
+    transform: translateY(-50%);
+  }
+
+  header.style-1 .main-menu ul.menu-list > li > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    padding: 20px 8px;
+    font-size: 14px;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li:first-child > a {
+    padding-left: 8px;
+  }
+
+  header.style-1 .nav-right {
+    flex-shrink: 0;
+    gap: 16px;
+  }
+
+  header.style-1 .nav-right .hotline-area {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  header.style-1 .nav-right .hotline-area .content span,
+  header.style-1 .nav-right .hotline-area .content h6,
+  header.style-1 .nav-right .hotline-area .content h6 a {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  header.style-1 .company-logo img {
+    max-width: 180px;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li {
+    padding: 0 2px;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li.menu-item-has-children {
+    padding-right: 16px;
+  }
+
+  header.style-1 .main-menu ul.menu-list > li > a {
+    padding: 18px 6px;
+    font-size: 13px;
+    letter-spacing: 0.2px;
+  }
+}

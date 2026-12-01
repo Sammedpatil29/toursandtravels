@@ -506,7 +506,7 @@
       ],
       "note": "This is a tentative itinerary. The final itinerary will be issued two days before the travel date.",
       "media": [
-            "assets/img/package_singapore.png",
+            "assets/img/package_singapore.jpg",
             "https://example.com/images/europe_2.jpg",
             "https://example.com/videos/europe_tour.mp4"
           ]
@@ -628,7 +628,7 @@
         "Lunch and Dinner (except as mentioned)."
       ],
       "media": [
-      "assets/img/package_bangkok.png",
+      "assets/img/package_bangkok.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -753,7 +753,7 @@
       "Any items specifically not mentioned in the itinerary"
     ],
     "media": [
-      "assets/img/package_srilanka.png",
+      "assets/img/package_srilanka.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -945,7 +945,7 @@
       "Any items specifically not mentioned in the itinerary."
     ],
     "media": [
-      "assets/img/package_kailash.png",
+      "assets/img/package_kailash.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ],
@@ -1051,7 +1051,7 @@
         "Alcoholic beverages, cool drinks."
       ],
       "media": [
-      "assets/img/package_pattaya.png",
+      "assets/img/package_pattaya.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -1172,7 +1172,7 @@
       "air_suvida_portal": "Upload vaccination certificate, passport front page, and passport-size photo to the Air Suvida portal 24 hours before arrival to India."
     },
     "media": [
-      "assets/img/package_dubai.png",
+      "assets/img/package_dubai.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -1761,7 +1761,7 @@
       "Ayodhya and Naimisaranyam small vehicle charges."
     ],
     "media": [
-      "assets/img/package_kashi.png",
+      "assets/img/package_kashi.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -1958,7 +1958,7 @@
       "Ropeway charges.",
       "Kathmandu and Naimisaranyam sightseeing mini vehicle charges."
     ],
-    "media": ["assets/img/package_muktinath.png"]
+    "media": ["assets/img/package_muktinath.jpg"]
   },
   {
     "package_name": "Rajasthan Special Package",
@@ -2124,7 +2124,7 @@
       "Mount Abu small vehicle charges and flight tickets."
     ],
     "media": [
-      "assets/img/package_rajastan.png",
+      "assets/img/package_rajastan.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -2295,7 +2295,7 @@
       "Flights/Trains (Special Domestic category)."
     ],
     "media": [
-      "assets/img/package_kashi.png",
+      "assets/img/package_kashi.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -2479,7 +2479,7 @@
       "Personal activities, Tips."
     ],
     "media": [
-      "assets/img/package_tamilnadu.png",
+      "assets/img/package_tamilnadu.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -2599,7 +2599,7 @@
       "Mini vehicle charge for Manali local and Ice Point."
     ],
     "media": [
-      "assets/img/package_shimla.png",
+      "assets/img/package_shimla.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -2713,7 +2713,7 @@
       "Horse charges."
     ],
     "media": [
-      "assets/img/package_kashmir.png",
+      "assets/img/package_kashmir.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -2850,7 +2850,7 @@
       "Optional tour cost and auto charges."
     ],
     "media": [
-      "assets/img/package_karnataka.png",
+      "assets/img/package_karnataka.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -2927,7 +2927,7 @@
       "Flight tickets/train tickets."
     ],
     "media": [
-      "assets/img/package_kashi.png",
+      "assets/img/package_kashi.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3038,7 +3038,7 @@
       "Flight tickets/Train tickets."
     ],
     "media": [
-      "assets/img/package_kerala.png",
+      "assets/img/package_kerala.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3190,7 +3190,7 @@
       "Personal activities, Tips."
     ],
     "media": [
-      "assets/img/package_maharashtra.png",
+      "assets/img/package_maharashtra.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3253,7 +3253,7 @@
       "Flight / Train Tickets."
     ],
     "media": [
-      "assets/img/package_goa.png",
+      "assets/img/package_goa.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3351,7 +3351,7 @@
       "Personal Activities, Tips."
     ],
     "media": [
-      "assets/img/package_andaman.png",
+      "assets/img/package_andaman.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3453,7 +3453,7 @@
       "Small Vehicle to Icepoint."
     ],
     "media": [
-      "assets/img/package_darjeeling.png",
+      "assets/img/package_darjeeling.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3581,7 +3581,7 @@
       "Personal activities, Tips."
     ],
     "media": [
-      "assets/img/package_guwahati.png",
+      "assets/img/package_guwahati.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3768,7 +3768,7 @@
       "Personal activities, Tips."
     ],
     "media": [
-      "assets/img/package_amarnath.png",
+      "assets/img/package_amarnath.jpg",
       "https://example.com/images/europe_2.jpg",
       "https://example.com/videos/europe_tour.mp4"
     ]
@@ -3915,7 +3915,7 @@
     ],
     "note": "Final itinerary will be provided two days before the travel date. The package is subject to changes. Some sites may be skipped due to time or weather conditions. The company is not responsible for environmental issues, political disputes, or flight-related issues. The tour program may change due to climate change or traffic conditions.",
     "media": [
-      "assets/img/package_dodham.png",
+      "assets/img/package_dodham.jpg",
       "https://example.com/images/saraswathi_pushkar_1.jpg",
       "https://example.com/videos/saraswathi_pushkar_tour.mp4"
     ]
@@ -4110,7 +4110,7 @@
       "The tour program may change due to climate changes, political issues, or traffic conditions."
     ],
     "media": [
-      "assets/img/package_chardham.png",
+      "assets/img/package_chardham.jpg",
       "https://example.com/images/saraswathi_chardham_pushkar_1.jpg",
       "https://example.com/videos/chardham_pushkar_tour.mp4"
     ]
@@ -4221,7 +4221,7 @@
       "The tour program may change due to climate changes, political issues, or traffic conditions."
     ],
     "media": [
-      "assets/img/package_singledham.png",
+      "assets/img/package_singledham.jpg",
       "https://example.com/images/saraswathi_pushkar_1.jpg",
       "https://example.com/videos/saraswathi_pushkar_tour.mp4"
     ]

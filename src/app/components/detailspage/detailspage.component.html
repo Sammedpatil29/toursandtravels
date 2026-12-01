@@ -1,23 +1,15 @@
 <!-- Floating Action Button -->
 <!-- Floating Button with Text -->
-<button class="floating-btn primary-btn1" (click)="onButtonClick(item)">
+<button *ngIf="item" class="floating-btn primary-btn1" (click)="onButtonClick(item)">
   <span style="white-space: wrap"
     >Book {{ item.place | uppercase }} Trip Now</span
   >
 </button>
 
-<div class="package-details-area mb-120 pt-5 position-relative">
+<div *ngIf="item" class="package-details-area mb-120 pt-5 position-relative">
   <div class="container">
     <h2 class="pb-5 text-center">{{ item.package_name }}</h2>
     <div class="row">
-      <div class="co-lg-12 d-flex justify-content-center mt-2">
-        <!-- <iframe class="iframe w-100" 
-                [src]="getVideoLinkWithLoop(item.videoLink)" 
-                title="YouTube video player" frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-              </iframe>   -->
-      </div>
       <div class="row g-xl-4 gy-5">
         <div class="col-xl-12">
           <ul class="tour-info-metalist">
@@ -50,7 +42,6 @@
               {{ item.place }}
             </li>
           </ul>
-          <!-- <h4>Included and Excluded</h4> -->
           <div class="includ-and-exclud-area mb-20 w-100">
             <div
               class="d-flex flex-column"
@@ -112,7 +103,6 @@
                 data-bs-parent="#tourPlan"
               >
                 <div class="accordion-body">
-                  <!-- <p>{{ data.description }}</p> -->
                   <div class="row text-wrap">
                     <div class="col-md-12 col-lg-6">
                       <ul class="exclud">
