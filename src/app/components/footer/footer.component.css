@@ -26,12 +26,14 @@
 }
 
 .footer-section .footer-top .footer-widget .single-contact .email-link {
-  font-size: 14.5px;
+  font-size: 13.5px;
+  letter-spacing: 0.1px;
   white-space: nowrap;
 }
 
-@media (min-width: 992px) and (max-width: 1199px) {
+@media (min-width: 1400px) {
   .footer-section .footer-top .footer-widget .single-contact .email-link {
-    font-size: 13px;
+    font-size: 14.5px;
+    letter-spacing: 0.2px;
   }
 }

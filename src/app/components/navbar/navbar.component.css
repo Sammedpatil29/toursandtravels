@@ -16,6 +16,15 @@
 }
 
 @media (min-width: 992px) {
+  .top-bar.style-2 {
+    padding: 9px 2.5%;
+  }
+
+  .topbar-phones {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
   header.style-1 {
     padding: 0 2.5%;
     gap: 12px;
@@ -93,6 +102,10 @@
 }
 
 @media (min-width: 992px) and (max-width: 1199px) {
+  .topbar-phones {
+    font-size: 13.5px;
+  }
+
   header.style-1 .company-logo img {
     max-width: 180px;
   }

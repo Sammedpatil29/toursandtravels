@@ -55,7 +55,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     this.swiperInstance = new Swiper(sliderEl as HTMLElement, {
       modules: [Autoplay, EffectFade, Navigation],
       slidesPerView: 1,
-      speed: 700,
+      speed: 600,
       effect: 'fade',
       fadeEffect: {
         crossFade: true,
@@ -68,7 +68,7 @@ export class HomeComponent implements OnInit, OnDestroy {
         nextEl: nextEl as HTMLElement,
         prevEl: prevEl as HTMLElement,
       },
-      loop: this.banners.length > 1,
+      rewind: this.banners.length > 1,
     });
   }
 
